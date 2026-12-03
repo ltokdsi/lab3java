@@ -76,9 +76,9 @@ public class Main {
         scanner.close();
     }
 
-    // --- Метод для Задачи 1.3 ---
+    // Метод для Задачи 1.3
     private static void interactiveSquare(Scanner scanner) {
-        System.out.println("\n--- Создание Квадрата ---");
+        System.out.println("\n Создание Квадрата ");
         double x = getValidDouble(scanner, "Введите X левого верхнего угла (например 5): ");
         double y = getValidDouble(scanner, "Введите Y левого верхнего угла (например 3): ");
         double side = getValidDouble(scanner, "Введите длину стороны (например 23): ");
@@ -105,9 +105,9 @@ public class Main {
         }
     }
 
-    // --- Метод для Задачи 2.4 ---
+    // Метод для Задачи 2.4
     private static void interactiveTree(Scanner scanner) {
-        System.out.println("\n--- Бинарное дерево ---");
+        System.out.println("\n Бинарное дерево ");
         Node root = new Node();
 
         int count = -1;
@@ -130,9 +130,9 @@ public class Main {
         System.out.println("Дерево после удаления: " + root.toString().trim());
     }
 
-    // --- Метод для Задачи 3.2 ---
+    // Метод для Задачи 3.2
     private static void interactiveClosedPolyline(Scanner scanner) {
-        System.out.println("\n--- Создание Замкнутой ломаной ---");
+        System.out.println("\n Создание Замкнутой ломаной ");
         ClosedPolyline closedPoly = new ClosedPolyline();
 
         int count = -1;
@@ -151,9 +151,9 @@ public class Main {
         System.out.println("Ее длина: " + String.format("%.2f", closedPoly.getLength()));
     }
 
-    // --- Метод для Задачи 4.4 ---
+    // Метод для Задачи 4.4
     private static void interactiveFigures(Scanner scanner) {
-        System.out.println("\n--- Фигуры и их площади ---");
+        System.out.println("\n Фигуры и их площади ");
         try {
             System.out.println("Ввод данных для Круга:");
             double cx = getValidDouble(scanner, "  Центр X: ");
@@ -190,9 +190,9 @@ public class Main {
         }
     }
 
-    // --- Метод для Задачи 5.5 ---
+    // Метод для Задачи 5.5
     private static void interactiveTotalLength(Scanner scanner) {
-        System.out.println("\n--- Сумма длин ---");
+        System.out.println("\n Сумма длин ");
         System.out.println("Ввод координат для Линии:");
         Line line = new Line(
                 getValidDouble(scanner, "  X1: "), getValidDouble(scanner, "  Y1: "),
@@ -211,9 +211,9 @@ public class Main {
         System.out.println("Общая длина: " + String.format("%.2f", Utils.totalLength(line, poly)));
     }
 
-    // --- Метод для Задачи 5.7 ---
+    // Метод для Задачи 5.7
     private static void interactiveMergeChains(Scanner scanner) {
-        System.out.println("\n--- Объединение ломаных ---");
+        System.out.println("\n Объединение ломаных ");
         try {
             double side = getValidDouble(scanner, "Введите сторону квадрата (в точке 0;0): ");
             Square sq = new Square(0, 0, side);
@@ -233,9 +233,9 @@ public class Main {
         }
     }
 
-    // --- Метод для Задачи 6.4 ---
+    // Метод для Задачи 6.4
     private static void interactiveComparePolylines(Scanner scanner) {
-        System.out.println("\n--- Сравнение ломаных ---");
+        System.out.println("\n Сравнение ломаных ");
         System.out.println("Введите 2 точки для первой ломаной:");
         Polyline p1 = new Polyline(
                 new Point(getValidDouble(scanner, "  Точка 1 X: "), getValidDouble(scanner, "  Точка 1 Y: ")),
@@ -253,9 +253,9 @@ public class Main {
         System.out.println("Одинаковые?: " + p1.equals(p2));
     }
 
-    // --- Метод для Задачи 7.3 ---
+    // Метод для Задачи 7.3
     private static void interactivePower(Scanner scanner) {
-        System.out.println("\n--- Возведение в степень ---");
+        System.out.println("\n Возведение в степень ");
         String xStr = getString(scanner, "Введите число X (целое): ");
         String yStr = getString(scanner, "Введите степень Y (целое): ");
         try {
@@ -265,9 +265,9 @@ public class Main {
         }
     }
 
-    // --- Метод для Задачи 8.4 ---
+    // Метод для Задачи 8.4
     private static void interactiveClonePoint(Scanner scanner) {
-        System.out.println("\n--- Клонирование точки ---");
+        System.out.println("\n Клонирование точки ");
         double x = getValidDouble(scanner, "Введите X: ");
         double y = getValidDouble(scanner, "Введите Y: ");
 
